@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="16.930153mm"
+   height="12.81482mm"
+   viewBox="0 0 16.930153 12.81482"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="-6.9115873e-22"
+       width="16.930153"
+       height="12.814819"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-97.632836,-163.98426)">
+    <g
+       id="Glyph_copy_2"
+       transform="matrix(0.26458333,0,0,0.26458333,97.63125,161.925)"
+       style="fill:#ffffff">
+      <path
+         d="M 63.125,9.977 C 62.223,8.656 60.706,7.783 58.994,7.783 H 5.006 C 3.33,7.783 1.848,8.625 0.939,9.9 l 31.16,25.982 z"
+         id="path1"
+         style="fill:#ffffff" />
+      <path
+         d="m 0.006,14.328 v 36.889 c 0,2.75 2.25,5 5,5 h 53.988 c 2.75,0 5,-2.25 5,-5 V 14.461 L 32.099,41.09 Z"
+         id="path2"
+         style="fill:#ffffff" />
+    </g>
+  </g>
+</svg>
